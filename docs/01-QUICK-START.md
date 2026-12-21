@@ -25,7 +25,7 @@ In PowerShell, run:
 ```powershell
 Get-FileHash .\Chadarius-SC-Suite.exe -Algorithm SHA256
 ```
-Expected SHA-256 (from the matching `.sha256` file): `8a0d08b4e041e591f494c802ac6c1def0af318485b6ff9b425e11e41448484f6`
+Expected SHA-256 (from the matching `.sha256` file): `1e3cdf0155382df77afcf60c8ebdf381f35a0c68b7e8850049309ea696470bdf`
 
 ## 5. Zero-Overwrite Guarantee
 - Your live Star Citizen `actionmaps.xml` and `Game.log` are **read-only** inputs.

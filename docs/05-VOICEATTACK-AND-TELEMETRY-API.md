@@ -5,6 +5,8 @@ Zero HCS monthly subscription required! This suite talks two-way with **VoiceAtt
 ## 1. Import the Starter Profile (`Chadarius-ASMBL-VoiceAttack-Starter.vap`)
 1. Open **VoiceAttack**.
 2. Click **Import Profile** and select `Chadarius-ASMBL-VoiceAttack-Starter.vap`.
+
+**v1.1 fix:** the v1.0 starter profile used `ExecuteApplication`, which is not a valid VoiceAttack action type, so VoiceAttack showed *"Instance validation error: 'ExecuteApplication' is not a valid value for ActionTypeEnum."* v1.1 uses `Launch` (the action type real VoiceAttack XML exports use for "Run an application"), with `powershell.exe` in `<Context>` and the command in `<Context2>`. It also adds the **"HUD All Panels"** command.
 3. Start the local bridge:
    ```powershell
    .\Chadarius-SC-Suite.exe telemetry --xml your.xml --org asmbl-chad --simulate --port 8775
