@@ -1,0 +1,28 @@
+STAR CITIZEN TELEMETRY, HOLOGRAM HUD & KEYBIND SUITE - CREDITS
+(draft, Milestone 1, December 21, 2026)
+
+(c) 2026 RevvedUpVeteran (Patrick Ryan). All rights reserved.
+Free Community Gift - Not for Sale.
+
+Created by RevvedUpVeteran (Patrick Ryan), for Atlantic Vanguard and friends.
+
+THANK YOU, BUZZZ KILLER
+A big thank-you to BuzZz Killer for freely sharing his Star Citizen keybinds with
+the community, including the Dual Virpil Constellation Alpha bindings this suite
+starts from. His XML keybind files remain his community work; this suite only
+imports them and credits him, and never claims them as its own.
+
+ORG LOGOS AND ARTWORK
+- Atlantic Vanguard: the Atlantic Vanguard name and maple-shield logo belong to
+  Atlantic Vanguard.
+- ASMBL (Assemble): the ASMBL logo is ASMBL's artwork, supplied by Patrick / ASMBL,
+  and is used only for Chad's gift and ASMBL packages.
+- Any other org's logo remains the property of that org.
+
+DISCLAIMER
+This is an unofficial, fan-made Star Citizen community tool. It is not
+affiliated with or endorsed by Cloud Imperium Games (CIG) or Roberts Space
+Industries (RSI). Star Citizen, Roberts Space Industries and related marks are
+trademarks of Cloud Imperium Rights LLC and Cloud Imperium Rights Ltd.
+
+(c) 2026 RevvedUpVeteran (Patrick Ryan) - Free Community Gift - Not for Sale - Thanks to BuzZz Killer

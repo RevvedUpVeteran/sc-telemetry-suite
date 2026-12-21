@@ -1,0 +1,44 @@
+STAR CITIZEN TELEMETRY, HOLOGRAM HUD & KEYBIND SUITE
+LICENCE - DRAFT FOR PATRICK'S REVIEW (Milestone 1, December 21, 2026)
+
+(c) 2026 RevvedUpVeteran (Patrick Ryan). All rights reserved.
+Freeware / All Rights Reserved - Non-Commercial Community Gift - Not for Sale.
+
+1. Ownership
+   All rights in this suite (its code, designs, layouts, templates, documents and
+   generated charts) belong to RevvedUpVeteran (Patrick Ryan). These rights are
+   reserved. Nothing in this licence transfers ownership to anyone.
+
+2. Free to use
+   You may use this suite, free of charge, for your own personal, non-commercial
+   Star Citizen play.
+
+3. Free to gift and share
+   You may give or share unmodified copies of this suite with friends and orgs,
+   free of charge, as long as this LICENSE.txt, CREDITS.txt and the copyright and
+   credit lines stay included and unchanged.
+
+4. Never sold
+   This suite is a free community gift. It may not be sold, rented, bundled with a
+   paid product, or redistributed commercially, in whole or in part.
+
+5. No claiming it as your own
+   You may not present this suite, or a modified copy of it, as your own work or
+   remove the copyright or credit notices.
+
+6. Other people's work
+   Keybind files imported into the suite (for example BuzZz Killer's free Star
+   Citizen keybinds) remain the work of their creators. Org logos and artwork
+   (for example the Atlantic Vanguard and ASMBL logos) remain the property of
+   their owners and are used only for that org's packages.
+
+7. Unofficial fan-made tool
+   This is an unofficial, fan-made Star Citizen community tool. It is not
+   affiliated with or endorsed by Cloud Imperium Games or Roberts Space
+   Industries. "Star Citizen" is a trademark of Cloud Imperium Rights LLC.
+
+8. No warranty
+   This suite is provided "as is", without warranty of any kind. Always keep
+   your own backups of your keybind files.
+
+Questions about these terms go to RevvedUpVeteran (Patrick Ryan).
