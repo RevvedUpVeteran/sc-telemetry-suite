@@ -194,3 +194,13 @@ public class VAInline {
 
 ---
 © 2026 RevvedUpVeteran (Patrick Ryan) — Free Community Gift, Never Sold. All rights reserved. Special thanks to BuzZz Killer for his community Star Citizen keybinds.
+
+
+## v1.2 Star Citizen 5.0 gRPC Telemetry & Spoken Readouts
+- **Official SC 5.0 gRPC Telemetry (read-only):** Connects to `127.0.0.1:2942` with `authorization: Bearer <passphrase>` (enable via Comms settings or `server.game.telemetry.enabled = 1` in `user.cfg`). Falls back cleanly to `Game.log` or Demo Preview when the game is offline.
+- **New Spoken Readout Endpoints (plain text for VoiceAttack TTS):**
+  - `GET /api/va/readout/heading` — Heading digits, speed, and master mode
+  - `GET /api/va/readout/speed` — Speed, master mode, and speed limiter ON/OFF
+  - `GET /api/va/readout/flight` — Heading, speed, altitude, shields, and fuel summary
+- **New `.vap` Commands:** `HUD Report Heading`, `HUD Report Speed`, `HUD Report Flight Status` (using verified `Launch` / `Say` action types).
+- **Extended `POST /api/va/telemetry`:** Also accepts `heading`, `master_mode`, `speed_limiter_on`, `speed_limiter_target` (labelled external), `altitude`, `radar_altitude`, `vsi`, `g_force`.

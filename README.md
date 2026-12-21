@@ -1,7 +1,19 @@
 # Star Citizen Telemetry, Hologram HUD, VoiceAttack & Keybind Suite
-## Chadarius Package v1.1 (ASMBL Edition)
+## Chadarius Package v1.2 (ASMBL Edition)
 
 Welcome, Chad, and welcome to every pilot in ASMBL and beyond! This is a free community gift from **RevvedUpVeteran (Patrick Ryan)**: org-branded Star Citizen keybinds, a Stream Deck pack, a resizable Hologram HUD, a local Live Telemetry Bridge, and two-way VoiceAttack integration, all in one ready-to-gift `.zip`.
+
+---
+
+## What's New in v1.2
+
+Built from Chad's feedback on Heading, SCM / Master Mode, and Speed Limiter telemetry:
+
+- **Official Star Citizen 5.0 Read-Only gRPC Telemetry Client (`127.0.0.1:2942`).** Connects directly to CIG's official local SC 5.0 Telemetry API using the published `sc.game.telemetry.v1` Protocol Buffers (`authorization: Bearer <passphrase>`). Streams live compass heading, speed, master mode, speed limiter ON/OFF, flight settings, altitude, radar altitude, VSI, G-meter, boost, fuel, shields, and hull—with clean automatic fallback to `Game.log` or Demo Preview when the game is offline or unauthenticated.
+- **0–360° Heading Compass Tape & Flight Instruments.** Added a centered dark-cockpit compass tape (`N / NE / E / SE / S / SW / W / NW` + bold `HDG` readout) to Combat & Flight (All-Panels Dashboard and Slot A), plus high-contrast **Flight Control Pills** (`SCM`/`NAV`, `LIMITER ON`/`OFF`, `CPLD`/`DECPL`, `G-SAFE`, `GEAR`, `VTOL`) and an **Instrument Strip** (`ALT`, `RAD ALT`, `VSI`, `G-METER`, `BOOST`).
+- **In-Browser SC 5.0 Telemetry Setup Card (`Tools` / `Alt+5`).** Shows live connection status, a 1-click source switcher (`SC 5.0 API` / `Game.log` / `Demo Preview`), masked passphrase input saved only locally in `~/.sc-telemetry-suite/telemetry_config.json` (never logged, shared, or returned by the API), a **Test Connection** button, and a copyable `user.cfg` snippet.
+- **VoiceAttack Spoken Readouts.** Added `GET /api/va/readout/heading`, `/api/va/readout/speed`, and `/api/va/readout/flight`, plus three new `.vap` commands (`HUD Report Heading`, `HUD Report Speed`, `HUD Report Flight Status`) using verified `Launch`/`Say` action types. Extended `POST /api/va/telemetry` to accept `heading`, `master_mode`, `speed_limiter_on`, `speed_limiter_target` (labelled external), `altitude`, `radar_altitude`, `vsi`, and `g_force`.
+- **Bundled `hud-check` fix.** `Chadarius-SC-Suite.exe hud-check` now resolves its bundled `hud/` schema cleanly out of the box.
 
 ---
 
@@ -21,7 +33,17 @@ The v1.0 download stays available below for reference.
 
 ## Download
 
-### v1.1 (current)
+### v1.2 (current)
+
+### [Download `Chadarius-Package-v1.2-ASMBL.zip` (32.6 MB) from Google Drive](https://drive.google.com/file/d/1XmrCsWsz6PFyIu2uBxH6nLf9PS8NnF3S/view?usp=sharing)
+
+- Google Drive page (view / download): <https://drive.google.com/file/d/1XmrCsWsz6PFyIu2uBxH6nLf9PS8NnF3S/view?usp=sharing>
+- Direct download: <https://drive.google.com/uc?export=download&id=1XmrCsWsz6PFyIu2uBxH6nLf9PS8NnF3S>
+- Checksum file (`.sha256`): [Google Drive](https://drive.google.com/file/d/1mF-ttFlFYd1mb3fGVqaNGRVdQDk7qP0m/view?usp=sharing) · [GitHub](Chadarius-Package-v1.2-ASMBL.zip.sha256)
+- SHA-256 (`Chadarius-Package-v1.2-ASMBL.zip`): `305975e9efc25fb38b7cf3acb1adc4924813e2df56175696eed29510795b0e47`
+- SHA-256 (`Chadarius-SC-Suite.exe`): `16a656cfd4ba568b3f5fdf77c33f3d892ff648cce5192b35aa27c31fb984bfa2`
+
+### v1.1 (previous)
 
 ### [Download `Chadarius-Package-v1.1-ASMBL.zip` (25.7 MB) from Google Drive](https://drive.google.com/file/d/1u6g_BVwghYm8Ri4jWRsFG3L38ETOqtMI/view?usp=sharing)
 

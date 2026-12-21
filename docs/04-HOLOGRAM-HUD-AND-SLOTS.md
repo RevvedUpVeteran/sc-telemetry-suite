@@ -31,3 +31,10 @@ Click **Tools** (or press Alt+5) to run the suite's command-line tools from the 
 
 ---
 © 2026 RevvedUpVeteran (Patrick Ryan) — Free Community Gift, Never Sold. All rights reserved. Special thanks to BuzZz Killer for his community Star Citizen keybinds.
+
+
+## v1.2 Flight Instruments & SC 5.0 Telemetry
+- **0-360° Heading Compass Tape** (`HDG`) at the top of Combat & Flight (All-Panels Dashboard and Slot A).
+- **Flight Control Pills:** `SCM`/`NAV` Master Mode, `LIMITER ON/OFF` (plus optional external target via API), `CPLD`/`DECPL`, `G-SAFE`, `GEAR`, `VTOL`.
+- **Instrument Strip:** `ALT`, `RAD ALT`, `VSI`, `G-METER`, and `BOOST` reserves.
+- **In-Browser SC 5.0 Setup (`Tools` / `Alt+5`):** Enter your Star Citizen 5.0 Comms passphrase (masked, saved only locally in `~/.sc-telemetry-suite/telemetry_config.json`), test `127.0.0.1:2942`, copy the `user.cfg` snippet, or switch between `SC 5.0 API`, `Game.log`, and `Demo Preview`.
